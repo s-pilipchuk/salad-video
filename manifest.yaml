@@ -1,0 +1,14 @@
+apt:
+  - libgl1
+  - libgl1-mesa-glx
+  - libglib2.0-0
+
+custom_nodes:
+  - comfyui-videohelpersuite
+
+models:
+  before_start:
+    - url: https://huggingface.co/Lightricks/LTX-Video/resolve/main/ltx-video-2b-v0.9.1.safetensors
+      local_path: /opt/ComfyUI/models/checkpoints/ltx-video-2b-v0.9.1.safetensors
+    - url: https://huggingface.co/Comfy-Org/mochi_preview_repackaged/resolve/main/split_files/text_encoders/t5xxl_fp16.safetensors
+      local_path: /opt/ComfyUI/models/clip/t5xxl_fp16.safetensors
